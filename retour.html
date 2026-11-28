@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Retour vers l'application</title>
+<link rel="stylesheet" href="style.css">
+<script>
+  // Page de retour OAuth : renvoie immédiatement le navigateur vers l'application locale
+  // (sur le même ordinateur), sans rien conserver ni transmettre ailleurs.
+  if (location.search) {
+    location.replace("http://localhost:8000/qbo/callback" + location.search);
+  }
+</script>
+</head>
+<body><main>
+<h1>Retour vers l'application…</h1>
+<p>Si rien ne se passe, vérifie que l'application est démarrée sur cet ordinateur.</p>
+<p lang="en"><em>Returning to the application. If nothing happens, make sure the application is running on this computer.</em></p>
+</main></body>
+</html>
